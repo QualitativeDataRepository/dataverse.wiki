@@ -32,7 +32,22 @@ One issue that has been addressed by SEAD (and DataOne in a different way) that 
 
 ### Mapping Datasets to DPN
 
+DPN has defined a profile/variant of BagIt for their use, which is used in packaging files uploaded through the DuraSpace user interface. Relevant features of DPN's bags:
+* BagIt requires a zipped Bag to be named using the identifier of the item being bagged and for that same name to be used as the top-level directory within the bag. DPN has chosen to use the internal DPN UUID for this purpose (versus an externally assigned DOI for example)
+* DPN has selected sha256 as the required algorithm for the manifest (manifest-sha256.txt).
+* DPN has decided to require the optional tag-manifest-<alg>.txt file which includes the hash values necessary to perform a fixity check on metadata files (manifest-<alg>.txt just covers the /data directory contents).
+* DPN has added a dpn-tags sub-directory and defined a dpn-info.txt file with some DPN sepcifci info such as metadata about the ingest node providing the material.
+* DPN allows additional tag directories that may be specific to individual nodes in DPN.
+* DPN requires the existence of some optional fields in bag-info.txt but allows their value to be empty.
 
+Aside from the quibble that the BagIt spec discusses allowing additional tag files but not explicitly, that I saw, additional sub-directories, the structure of DPN bags suggests a few basic potential approaches to integration:
+* the API could be used to submit datafiles and dataset metadata to DPN which would build a zipped bag. To be useful, this approach would have to allow submission of additional files such as the ORE map and pid-info.txt files discussed above.
+* the API could be used to submit the entire Bag structure (unzipped), causing DPN to create a Bag around the unzipped Bag provided. This adds a layer of indirection, but would keep the metadata and datafiles visible in DPN (in comparison with the next options).
+* a zipped bag generated in Dataverse could be augmented with dpn specific information and submitted as a direct replacement for the bag it would have generated via GUI submission of datafiles. For this to work, DPN would have to accept such Bags (which I've heard is true but have not verified), and we would have to be able to retrieve ingest node metadata required for the Bag or to treat Dataverse as an ingest node.
+* a zipped Bag could be submitted as the sole content file to be added to a DPN-generated DPN bag. This would result in a layer of indirection/wrapping but would minimize the coupling between the systems.
+There are some actions, such as implementing sha256 hash values as an option in DV and using that on projects that wish to submit to DPN that would probably be worthwhile for future validation efforts, regardless of which option is pursued.
+So far, we have not tried to implement any of these options.
 
-
+# Feedback Welcome
+QDR is interested in creating a robust solution that meets its needs while hopefully providing a general solution that could help others in the DV community. Towards that end, we're very interested in getting feedback on the conceptualization here as well as the practical aspects of implementation as described here and evident in the proof-of-concept ORE and Bag implementations available in the repository.
 
