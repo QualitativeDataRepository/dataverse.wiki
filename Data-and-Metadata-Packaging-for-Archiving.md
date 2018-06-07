@@ -60,7 +60,7 @@ Initial feedback is being requested via a [Post to Dataverse Community](https://
 * Update to BagIt 1.0 from 0.97
 * calculation of basic stats including total data size, # of data files, list of data file mimetypes during bagging (added to oremap, total size still reported in the bag-info file)
 * use of static terms and translations to simplify updating the mapping of terms during development and potentially to allow dynamic configuration of mappings
-* Minor bug fixes (e.g. use of relative paths in manifest-*.txt and pid-mapping files) and cleanup (e.g. don't use arrays for single values, retrieve source organization name, address, email from Bundle instead of hard-coding).
+* Minor bug fixes (e.g. use of relative paths in manifest-*.txt and pid-mapping files, Dataverse bug Datafield.isEmpty(false) not working) and cleanup (e.g. don't use arrays for single values, retrieve source organization name, address, email from Bundle instead of hard-coding).
 
 
 ## Sample files:
