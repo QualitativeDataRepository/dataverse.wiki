@@ -66,5 +66,5 @@ Initial feedback is being requested via a [Post to Dataverse Community](https://
 ## Sample files:
 * [BagIT Bag of a sample dataset](https://github.com/QualitativeDataRepository/dataverse/blob/feature/QDR-953/src/test/resources/doi_10_5072_FK2HYIXMY.zip) 
 * [ORE Map file (as exported](https://github.com/QualitativeDataRepository/dataverse/blob/feature/QDR-953/src/test/resources/oremap.txt)
-* [ORE Map file (from the BagIt zip with updated hashes and stats)](https://github.com/QualitativeDataRepository/dataverse/blob/feature/QDR-953/src/test/resources/oremap.jsonldtxt)
+* [ORE Map file (from the BagIt zip with updated hashes and stats)](https://github.com/QualitativeDataRepository/dataverse/blob/feature/QDR-953/src/test/resources/oremap.jsonld.txt)
 
