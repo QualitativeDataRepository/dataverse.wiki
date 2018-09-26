@@ -63,8 +63,7 @@ Initial feedback is being requested via a [Post to Dataverse Community](https://
 * Minor bug fixes (e.g. use of relative paths in manifest-*.txt and pid-mapping files, Dataverse bug Datafield.isEmpty(false) not working) and cleanup (e.g. don't use arrays for single values, retrieve source organization name, address, email from Bundle instead of hard-coding, add contact info to baginfo.txt).
 
 
-## Sample files:
-* [BagIT Bag of a sample dataset](https://github.com/QualitativeDataRepository/dataverse/blob/feature/QDR-953/src/test/resources/doi_10_5072_FK2HYIXMY.zip) 
-* [ORE Map file (as exported](https://github.com/QualitativeDataRepository/dataverse/blob/feature/QDR-953/src/test/resources/oremap.txt)
-* [ORE Map file (from the BagIt zip with updated hashes and stats)](https://github.com/QualitativeDataRepository/dataverse/blob/feature/QDR-953/src/test/resources/oremap.jsonld.txt)
-
+## Sample files (updated 9/26/2018):
+* [BagIT Bag of a sample dataset](https://github.com/QualitativeDataRepository/dataverse/raw/feature/QDR-953/src/test/resources/doi-10-5072-fk2hyixmyv1.0.zip) 
+* [ORE Map file (as exported](https://github.com/QualitativeDataRepository/dataverse/raw/feature/QDR-953/src/test/resources/oai-ore.jsonld)
+* [datacite.xml file sent to DPN with the Bag (included in the bag as well)] (https://raw.githubusercontent.com/QualitativeDataRepository/dataverse/feature/QDR-953/src/test/resources/datacite.xml)
