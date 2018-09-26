@@ -65,5 +65,5 @@ Initial feedback is being requested via a [Post to Dataverse Community](https://
 
 ## Sample files (updated 9/26/2018):
 * [BagIT Bag of a sample dataset](https://github.com/QualitativeDataRepository/dataverse/raw/feature/QDR-953/src/test/resources/doi-10-5072-fk2hyixmyv1.0.zip) 
-* [ORE Map file (as exported](https://github.com/QualitativeDataRepository/dataverse/raw/feature/QDR-953/src/test/resources/oai-ore.jsonld)
-* [datacite.xml file sent to DPN with the Bag (included in the bag as well)] (https://raw.githubusercontent.com/QualitativeDataRepository/dataverse/feature/QDR-953/src/test/resources/datacite.xml)
+* [ORE Map file (as exported)](https://github.com/QualitativeDataRepository/dataverse/raw/feature/QDR-953/src/test/resources/oai-ore.jsonld)
+* [datacite.xml file sent to DPN with the Bag (included in the bag as well)](https://raw.githubusercontent.com/QualitativeDataRepository/dataverse/feature/QDR-953/src/test/resources/datacite.xml)
