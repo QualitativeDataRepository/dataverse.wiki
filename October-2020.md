@@ -5,7 +5,7 @@ Each month we publish a short update of the technical team's ongoing and planned
   * We estimate this is ~ 1 week worth of work to complete and move to Prod
 * Reserve file PIDs
   * Submitted PR to IQSS https://github.com/IQSS/dataverse/pull/7334 - but waiting for progress on speed of DOI registration issue https://github.com/IQSS/dataverse/issues/7393 to implement
-* Site / Data Search - Working to provide clearer hints to users about queries posed in different search boxes on qdr.syr.edu 
+* Site / Data Search - Working to provide clearer hints to users about queries posed in different search boxes on qdr.syr.edu  https://github.com/QualitativeDataRepository/drupal8/issues/12 
 
 ## QDR Contributions to IQSS 
 - [#7178](https://github.com/IQSS/dataverse/pull/7178/commits) - fixed a minor bug causing failures on original API calls, updated prod metrics caching/db to handle requests until update is deployed (so QDR stats are reported in the global summaries). (FWIW: Also did work for GDCC to make global metrics ask for json on endpoints where QDR added json/csv options.)
