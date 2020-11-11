@@ -8,10 +8,10 @@ Each month we publish a short update of the technical team's ongoing and planned
 * Site / Data Search - Working to provide clearer hints to users about queries posed in different search boxes on qdr.syr.edu 
 
 ## QDR Contributions to IQSS 
-    - [#7178](https://github.com/IQSS/dataverse/pull/7178/commits) - fixed a minor bug causing failures on original API calls, updated prod metrics caching/db to handle requests until update is deployed (so QDR stats are reported in the global summaries). (FWIW: Also did work for GDCC to make global metrics ask for json on endpoints where QDR added json/csv options.)
-    - [#7334](https://github.com/IQSS/dataverse/pull/7334) -File PID registration at creation - updated and added code to also check/do registration at publication time if it hadn't been done before/added a failure message analogous to the one for dataset PID if this fails.
-    - [#7336](https://github.com/IQSS/dataverse/pull/7336) - update to file replace to check for name conflicts with other files
-    - [#7337](https://github.com/IQSS/dataverse/pull/7337) - allow replacement of draft file, keeping file metadata except file name
+- [#7178](https://github.com/IQSS/dataverse/pull/7178/commits) - fixed a minor bug causing failures on original API calls, updated prod metrics caching/db to handle requests until update is deployed (so QDR stats are reported in the global summaries). (FWIW: Also did work for GDCC to make global metrics ask for json on endpoints where QDR added json/csv options.)
+- [#7334](https://github.com/IQSS/dataverse/pull/7334) -File PID registration at creation - updated and added code to also check/do registration at publication time if it hadn't been done before/added a failure message analogous to the one for dataset PID if this fails.
+- [#7336](https://github.com/IQSS/dataverse/pull/7336) - update to file replace to check for name conflicts with other files
+- [#7337](https://github.com/IQSS/dataverse/pull/7337) - allow replacement of draft file, keeping file metadata except file name
 
 ## Engagement 
 * TT submitted 2 PIDPalooza submissions
